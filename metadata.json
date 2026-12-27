@@ -1,0 +1,6 @@
+{
+  "name": "Sarveswaran Chit Funds",
+  "description": "Minimalist bilingual chit fund management platform with transparent 12-month schedules, community groups, admin ledger controls, and a multilingual South Indian voice assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
